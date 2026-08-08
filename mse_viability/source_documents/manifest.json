@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "MSE-0001",
+    "excel": "source_documents/excel/MSE-0001.xlsx",
+    "pptx": "source_documents/pptx/MSE-0001.pptx",
+    "scan": "source_documents/scans/MSE-0001.png"
+  },
+  {
+    "case_id": "MSE-0002",
+    "excel": "source_documents/excel/MSE-0002.xlsx",
+    "pptx": "source_documents/pptx/MSE-0002.pptx",
+    "scan": "source_documents/scans/MSE-0002.png"
+  },
+  {
+    "case_id": "MSE-0003",
+    "excel": "source_documents/excel/MSE-0003.xlsx",
+    "pptx": "source_documents/pptx/MSE-0003.pptx",
+    "scan": "source_documents/scans/MSE-0003.png"
+  },
+  {
+    "case_id": "MSE-0004",
+    "excel": "source_documents/excel/MSE-0004.xlsx",
+    "pptx": "source_documents/pptx/MSE-0004.pptx",
+    "scan": "source_documents/scans/MSE-0004.png"
+  },
+  {
+    "case_id": "MSE-0005",
+    "excel": "source_documents/excel/MSE-0005.xlsx",
+    "pptx": "source_documents/pptx/MSE-0005.pptx",
+    "scan": "source_documents/scans/MSE-0005.png"
+  },
+  {
+    "case_id": "MSE-0006",
+    "excel": "source_documents/excel/MSE-0006.xlsx",
+    "pptx": "source_documents/pptx/MSE-0006.pptx",
+    "scan": "source_documents/scans/MSE-0006.png"
+  },
+  {
+    "case_id": "MSE-0007",
+    "excel": "source_documents/excel/MSE-0007.xlsx",
+    "pptx": "source_documents/pptx/MSE-0007.pptx",
+    "scan": "source_documents/scans/MSE-0007.png"
+  },
+  {
+    "case_id": "MSE-0008",
+    "excel": "source_documents/excel/MSE-0008.xlsx",
+    "pptx": "source_documents/pptx/MSE-0008.pptx",
+    "scan": "source_documents/scans/MSE-0008.png"
+  }
+]

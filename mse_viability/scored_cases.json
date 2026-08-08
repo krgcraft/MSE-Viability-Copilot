@@ -1,0 +1,356 @@
+[
+  {
+    "case_id": "MSE-0002",
+    "business_type": "Retail Shop",
+    "owner_first_name": "Aisha",
+    "viability_score": 35.6,
+    "factor_contributions": {
+      "net_position": 0.0,
+      "revenue_trend": 20.0,
+      "missed_payments": 2.5,
+      "overdraft_util": 9.0,
+      "doc_risk_flags": 4.1
+    },
+    "factor_weights": {
+      "net_position": 30,
+      "revenue_trend": 20,
+      "missed_payments": 25,
+      "overdraft_util": 15,
+      "doc_risk_flags": 10
+    },
+    "recommended_strategy": "Forbearance / repayment restructure",
+    "strategy_reason": "Clear signs of stress (recent missed payments indicate active repayment stress; business is at or below break-even after loan repayments) but business shows ongoing viability; restructuring the repayment schedule is proportionate.",
+    "risk_reasons": [
+      "recent missed payments indicate active repayment stress",
+      "business is at or below break-even after loan repayments",
+      "adverse signals found in submitted documents"
+    ],
+    "inputs_used": {
+      "financials": {
+        "monthly_revenue": 7849.69,
+        "revenue_trend": "recovering",
+        "monthly_expenses": 8279.19,
+        "net_monthly_position": -1600.02,
+        "loan_balance": 8727.86,
+        "monthly_emi": 385.55,
+        "missed_payments_last_6m": 3,
+        "overdraft_utilisation_pct": 47.2
+      },
+      "rm_notes": "Sounded cooperative and proactive on the call. Aisha mentioned a family health issue affecting hours worked as the main driver.",
+      "doc_extracts": {
+        "source": "scanned_arrears_letter.jpg",
+        "extracted_summary": "Utility company final notice referenced, no amount visible.",
+        "extraction_confidence": 0.59
+      }
+    }
+  },
+  {
+    "case_id": "MSE-0003",
+    "business_type": "Bakery",
+    "owner_first_name": "Maya",
+    "viability_score": 37.0,
+    "factor_contributions": {
+      "net_position": 0.0,
+      "revenue_trend": 8.0,
+      "missed_payments": 10.0,
+      "overdraft_util": 9.0,
+      "doc_risk_flags": 10.0
+    },
+    "factor_weights": {
+      "net_position": 30,
+      "revenue_trend": 20,
+      "missed_payments": 25,
+      "overdraft_util": 15,
+      "doc_risk_flags": 10
+    },
+    "recommended_strategy": "Forbearance / repayment restructure",
+    "strategy_reason": "Clear signs of stress (recent missed payments indicate active repayment stress; business is at or below break-even after loan repayments) but business shows ongoing viability; restructuring the repayment schedule is proportionate.",
+    "risk_reasons": [
+      "recent missed payments indicate active repayment stress",
+      "business is at or below break-even after loan repayments",
+      "revenue trend is declining or volatile"
+    ],
+    "inputs_used": {
+      "financials": {
+        "monthly_revenue": 20756.82,
+        "revenue_trend": "volatile",
+        "monthly_expenses": 19057.13,
+        "net_monthly_position": -5082.14,
+        "loan_balance": 116988.97,
+        "monthly_emi": 3668.31,
+        "missed_payments_last_6m": 2,
+        "overdraft_utilisation_pct": 35.8
+      },
+      "rm_notes": "Maya mentioned a new competitor opening nearby as the main driver. Considering closing the business.",
+      "doc_extracts": {
+        "source": "scanned_arrears_letter.jpg",
+        "extracted_summary": "Handwritten note: 'can pay reduced amount from next month'.",
+        "extraction_confidence": 0.87
+      }
+    }
+  },
+  {
+    "case_id": "MSE-0005",
+    "business_type": "IT Freelancer",
+    "owner_first_name": "Maya",
+    "viability_score": 49.1,
+    "factor_contributions": {
+      "net_position": 0.0,
+      "revenue_trend": 16.0,
+      "missed_payments": 25.0,
+      "overdraft_util": 4.5,
+      "doc_risk_flags": 3.6
+    },
+    "factor_weights": {
+      "net_position": 30,
+      "revenue_trend": 20,
+      "missed_payments": 25,
+      "overdraft_util": 15,
+      "doc_risk_flags": 10
+    },
+    "recommended_strategy": "Forbearance / repayment restructure",
+    "strategy_reason": "Clear signs of stress (business is at or below break-even after loan repayments; adverse signals found in submitted documents) but business shows ongoing viability; restructuring the repayment schedule is proportionate.",
+    "risk_reasons": [
+      "business is at or below break-even after loan repayments",
+      "adverse signals found in submitted documents",
+      "overdraft utilisation is high, limited liquidity buffer"
+    ],
+    "inputs_used": {
+      "financials": {
+        "monthly_revenue": 24769.51,
+        "revenue_trend": "stable",
+        "monthly_expenses": 24578.96,
+        "net_monthly_position": -4736.69,
+        "loan_balance": 102399.42,
+        "monthly_emi": 4431.85,
+        "missed_payments_last_6m": 0,
+        "overdraft_utilisation_pct": 82.3
+      },
+      "rm_notes": "Maya mentioned a family health issue affecting hours worked as the main driver. Wants to avoid CVA if at all possible.",
+      "doc_extracts": {
+        "source": "bank_statement_scan.jpg",
+        "extracted_summary": "Bank statement shows two bounced direct debits in the last 60 days.",
+        "extraction_confidence": 0.64
+      }
+    }
+  },
+  {
+    "case_id": "MSE-0007",
+    "business_type": "Hair Salon",
+    "owner_first_name": "Alex",
+    "viability_score": 51.6,
+    "factor_contributions": {
+      "net_position": 0.0,
+      "revenue_trend": 16.0,
+      "missed_payments": 25.0,
+      "overdraft_util": 9.0,
+      "doc_risk_flags": 1.6
+    },
+    "factor_weights": {
+      "net_position": 30,
+      "revenue_trend": 20,
+      "missed_payments": 25,
+      "overdraft_util": 15,
+      "doc_risk_flags": 10
+    },
+    "recommended_strategy": "Forbearance / repayment restructure",
+    "strategy_reason": "Clear signs of stress (business is at or below break-even after loan repayments; adverse signals found in submitted documents) but business shows ongoing viability; restructuring the repayment schedule is proportionate.",
+    "risk_reasons": [
+      "business is at or below break-even after loan repayments",
+      "adverse signals found in submitted documents"
+    ],
+    "inputs_used": {
+      "financials": {
+        "monthly_revenue": 21944.26,
+        "revenue_trend": "stable",
+        "monthly_expenses": 21148.19,
+        "net_monthly_position": -2801.93,
+        "loan_balance": 96712.89,
+        "monthly_emi": 3159.11,
+        "missed_payments_last_6m": 0,
+        "overdraft_utilisation_pct": 43.9
+      },
+      "rm_notes": "Sounded defensive about numbers on the call. Alex mentioned a new competitor opening nearby as the main driver.",
+      "doc_extracts": {
+        "source": "bank_statement_scan.jpg",
+        "extracted_summary": "Reference to a council tax arrears letter, amount partially illegible.",
+        "extraction_confidence": 0.84
+      }
+    }
+  },
+  {
+    "case_id": "MSE-0004",
+    "business_type": "Hair Salon",
+    "owner_first_name": "Jordan",
+    "viability_score": 53.5,
+    "factor_contributions": {
+      "net_position": 9.0,
+      "revenue_trend": 8.0,
+      "missed_payments": 17.5,
+      "overdraft_util": 9.0,
+      "doc_risk_flags": 10.0
+    },
+    "factor_weights": {
+      "net_position": 30,
+      "revenue_trend": 20,
+      "missed_payments": 25,
+      "overdraft_util": 15,
+      "doc_risk_flags": 10
+    },
+    "recommended_strategy": "Forbearance / repayment restructure",
+    "strategy_reason": "Clear signs of stress (business is at or below break-even after loan repayments; revenue trend is declining or volatile) but business shows ongoing viability; restructuring the repayment schedule is proportionate.",
+    "risk_reasons": [
+      "business is at or below break-even after loan repayments",
+      "revenue trend is declining or volatile"
+    ],
+    "inputs_used": {
+      "financials": {
+        "monthly_revenue": 22062.64,
+        "revenue_trend": "volatile",
+        "monthly_expenses": 17407.13,
+        "net_monthly_position": -1104.63,
+        "loan_balance": 79196.66,
+        "monthly_emi": 2450.74,
+        "missed_payments_last_6m": 1,
+        "overdraft_utilisation_pct": 41.3
+      },
+      "rm_notes": "Considering closing the business. Jordan mentioned a family health issue affecting hours worked as the main driver.",
+      "doc_extracts": {
+        "source": "bank_statement_scan.jpg",
+        "extracted_summary": "Handwritten note: 'can pay reduced amount from next month'.",
+        "extraction_confidence": 0.62
+      }
+    }
+  },
+  {
+    "case_id": "MSE-0008",
+    "business_type": "Taxi Firm",
+    "owner_first_name": "Chris",
+    "viability_score": 59.5,
+    "factor_contributions": {
+      "net_position": 30.0,
+      "revenue_trend": 8.0,
+      "missed_payments": 2.5,
+      "overdraft_util": 9.0,
+      "doc_risk_flags": 10.0
+    },
+    "factor_weights": {
+      "net_position": 30,
+      "revenue_trend": 20,
+      "missed_payments": 25,
+      "overdraft_util": 15,
+      "doc_risk_flags": 10
+    },
+    "recommended_strategy": "Light-touch support - proactive check-in",
+    "strategy_reason": "Generally stable but with recent missed payments indicate active repayment stress; a check-in call is proportionate.",
+    "risk_reasons": [
+      "recent missed payments indicate active repayment stress",
+      "revenue trend is declining or volatile"
+    ],
+    "inputs_used": {
+      "financials": {
+        "monthly_revenue": 5454.15,
+        "revenue_trend": "volatile",
+        "monthly_expenses": 3976.51,
+        "net_monthly_position": 311.07,
+        "loan_balance": 8363.48,
+        "monthly_emi": 348.45,
+        "missed_payments_last_6m": 3,
+        "overdraft_utilisation_pct": 33.2
+      },
+      "rm_notes": "Chris mentioned a new competitor opening nearby as the main driver. Sounded cooperative and proactive on the call.",
+      "doc_extracts": {
+        "source": "bank_statement_scan.jpg",
+        "extracted_summary": "No adverse documents found in this batch.",
+        "extraction_confidence": 0.81
+      }
+    }
+  },
+  {
+    "case_id": "MSE-0006",
+    "business_type": "Garden Landscaping",
+    "owner_first_name": "Aisha",
+    "viability_score": 67.0,
+    "factor_contributions": {
+      "net_position": 30.0,
+      "revenue_trend": 8.0,
+      "missed_payments": 10.0,
+      "overdraft_util": 9.0,
+      "doc_risk_flags": 10.0
+    },
+    "factor_weights": {
+      "net_position": 30,
+      "revenue_trend": 20,
+      "missed_payments": 25,
+      "overdraft_util": 15,
+      "doc_risk_flags": 10
+    },
+    "recommended_strategy": "Light-touch support - proactive check-in",
+    "strategy_reason": "Generally stable but with recent missed payments indicate active repayment stress; a check-in call is proportionate.",
+    "risk_reasons": [
+      "recent missed payments indicate active repayment stress",
+      "revenue trend is declining or volatile"
+    ],
+    "inputs_used": {
+      "financials": {
+        "monthly_revenue": 22463.03,
+        "revenue_trend": "volatile",
+        "monthly_expenses": 16205.63,
+        "net_monthly_position": 1886.86,
+        "loan_balance": 23638.6,
+        "monthly_emi": 1001.09,
+        "missed_payments_last_6m": 2,
+        "overdraft_utilisation_pct": 33.1
+      },
+      "rm_notes": "Sounded defensive about numbers on the call. Considering closing the business.",
+      "doc_extracts": {
+        "source": "scanned_arrears_letter.jpg",
+        "extracted_summary": "Handwritten note: 'can pay reduced amount from next month'.",
+        "extraction_confidence": 0.76
+      }
+    }
+  },
+  {
+    "case_id": "MSE-0001",
+    "business_type": "Hair Salon",
+    "owner_first_name": "Alex",
+    "viability_score": 69.0,
+    "factor_contributions": {
+      "net_position": 18.0,
+      "revenue_trend": 16.0,
+      "missed_payments": 10.0,
+      "overdraft_util": 15.0,
+      "doc_risk_flags": 10.0
+    },
+    "factor_weights": {
+      "net_position": 30,
+      "revenue_trend": 20,
+      "missed_payments": 25,
+      "overdraft_util": 15,
+      "doc_risk_flags": 10
+    },
+    "recommended_strategy": "Light-touch support - proactive check-in",
+    "strategy_reason": "Generally stable but with recent missed payments indicate active repayment stress; a check-in call is proportionate.",
+    "risk_reasons": [
+      "recent missed payments indicate active repayment stress"
+    ],
+    "inputs_used": {
+      "financials": {
+        "monthly_revenue": 19314.11,
+        "revenue_trend": "stable",
+        "monthly_expenses": 14709.73,
+        "net_monthly_position": 571.47,
+        "loan_balance": 90484.78,
+        "monthly_emi": 3646.63,
+        "missed_payments_last_6m": 2,
+        "overdraft_utilisation_pct": 17.7
+      },
+      "rm_notes": "Alex mentioned seasonal slowdown as the main driver. Has already cut staff hours.",
+      "doc_extracts": {
+        "source": "scanned_arrears_letter.jpg",
+        "extracted_summary": "No adverse documents found in this batch.",
+        "extraction_confidence": 0.8
+      }
+    }
+  }
+]
